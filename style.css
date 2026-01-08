@@ -1,0 +1,67 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+
+body{background:#050505;color:white;overflow-x:hidden}
+
+canvas{position:fixed;inset:0;z-index:-2}
+
+#glow{
+position:fixed;width:400px;height:400px;
+background:radial-gradient(circle,rgba(255,0,0,.35),transparent 70%);
+pointer-events:none;z-index:-1;
+}
+
+.hero{
+min-height:100vh;padding:10%;
+display:flex;justify-content:space-between;align-items:center;
+}
+
+.left h1 span{color:#ff2b2b}
+
+.left *{animation:fadeUp 1s ease forwards}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:none}
+}
+
+nav a{
+margin-right:15px;color:white;text-decoration:none;
+border-bottom:1px solid transparent;
+}
+
+nav a:hover{border-color:red}
+
+#soundBtn{
+margin-top:20px;background:none;color:white;
+border:1px solid red;padding:8px 14px;cursor:pointer;
+}
+
+.right img{
+width:320px;filter:drop-shadow(0 0 40px red);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{50%{transform:translateY(-15px)}}
+
+section{padding:80px 10%}
+
+.card{
+background:#111;padding:25px;border-radius:14px;
+margin:20px 0;transition:.25s;
+}
+
+.card:hover{box-shadow:0 0 30px rgba(255,0,0,.6)}
+
+.link{text-decoration:none;color:white}
+
+.card img{width:22px;margin-right:8px;vertical-align:middle}
+
+.vouches{
+display:grid;grid-template-columns:repeat(auto-fit,200px);
+gap:20px;
+}
+
+.vouches img{
+width:100%;border-radius:10px;
+box-shadow:0 0 20px rgba(255,0,0,.4);
+}
